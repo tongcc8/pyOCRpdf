@@ -17,3 +17,7 @@ output/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# pdf orig files
+*.pdf
+
