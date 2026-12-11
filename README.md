@@ -1,5 +1,6 @@
 # pyOCRpdf
-
+# git setup 20261211
+#
 OCR a scanned PDF into a plain-text file and a searchable PDF, using
 [Tesseract](https://github.com/tesseract-ocr/tesseract), PyMuPDF and OpenCV.
 

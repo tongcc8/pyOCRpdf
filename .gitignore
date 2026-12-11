@@ -19,5 +19,6 @@ Thumbs.db
 .vscode/
 
 # pdf orig files, files size too large to be stored in git
+# pdf not to sync
 *.pdf
 
