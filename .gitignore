@@ -18,6 +18,6 @@ output/
 Thumbs.db
 .vscode/
 
-# pdf orig files
+# pdf orig files, files size too large to be stored in git
 *.pdf
 
